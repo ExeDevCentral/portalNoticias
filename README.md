@@ -172,3 +172,5 @@ Distributed under the **MIT License**. Refer to `LICENSE` for further contractua
 </div>
 
 <!-- ExeDevCentral Audit & Quality Stamp: 2026-11-14 (Phase 10/10) -->
+
+_Última revisión: 2026-12-19 11:19 ART_
