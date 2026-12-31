@@ -173,4 +173,4 @@ Distributed under the **MIT License**. Refer to `LICENSE` for further contractua
 
 <!-- ExeDevCentral Audit & Quality Stamp: 2026-11-14 (Phase 10/10) -->
 
-_Última revisión: 2026-12-30 12:08 ART_
+_Última revisión: 2026-12-31 12:17 ART_
